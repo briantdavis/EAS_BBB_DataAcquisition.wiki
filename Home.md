@@ -1,2 +1,3 @@
-# Welcome to the eas_bbb_version1 wiki!
-This is a test page
+# Welcome to the EagleAeroSport Data Acquisition wiki!
+---
+This software is being developed at ERAU-PC as one aspect of the design of airborne instrumentation system for a Van's RV-12 aircraft.
